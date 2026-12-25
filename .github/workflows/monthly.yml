@@ -1,0 +1,20 @@
+name: monthly-exam-check
+on:
+  schedule:
+    - cron: '0 2 1 * *'
+  workflow_dispatch:
+permissions:
+  issues: write
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: 'Monthly check: official exam notifications (jkssb.nic.in)',
+              body: 'Open jkssb.nic.in, verify dates/marks/negative marking/typing accuracy rule, and update exams.json with checkedOn and official URL.',
+            });

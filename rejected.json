@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "date": "2026-12-26",
+    "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355539&reg=48&lang=2",
+    "sourceTitle": "पेसा (PESA) के 30 वर्ष",
+    "question": "The Provisions of the Panchayats (Extension to the Scheduled Areas) Act, 1996 (PESA) was formulated based on the recommendations of which committee?",
+    "reason": "verifier_error:The operation was aborted due to timeout"
+  },
+  {
+    "date": "2026-12-26",
+    "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355539&reg=48&lang=2",
+    "sourceTitle": "पेसा (PESA) के 30 वर्ष",
+    "question": "Under the PESA Act, 1996, the provisions of which Part of the Constitution of India were extended to the Scheduled Areas?",
+    "reason": "verifier_error:The operation was aborted due to timeout"
+  },
+  {
+    "date": "2026-12-26",
+    "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355505&reg=48&lang=2",
+    "sourceTitle": "भारत ने ऊर्जा सुरक्षा को मजबूत किया, घरेलू खोज का विस्तार किया और स्वच्छ ऊर्जा की ओर बदलाव में तेजी लाया: पेट्रोलियम और प्राकृतिक गैस मंत्रालय की वर्षांत समीक्षा 2026",
+    "question": "What is the financial outlay allocated for the national offshore exploration initiative 'Samudra Manthan' to boost domestic hydrocarbon production?",
+    "reason": "verifier_error:The operation was aborted due to timeout"
+  }
+]

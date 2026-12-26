@@ -1,0 +1,24 @@
+{
+  "schema": 2,
+  "date": "2026-12-26",
+  "items": [
+    {
+      "id": "0181b61ec44f1f07",
+      "topic": "Government Initiatives",
+      "headline": "PSU OMCs Establish 'Apna Ghar' Amenities for Truckers",
+      "summary": "PSU Oil Marketing Companies are establishing 'Apna Ghar' wayside amenities at retail outlets across India to provide safe and convenient resting points for truckers, enhance road safety, and support rural employment.",
+      "question": "Which wayside amenity initiative is being established at retail outlets by PSU Oil Marketing Companies (OMCs) to provide rest facilities for long-distance truckers?",
+      "options": [
+        "Trucker Vishram",
+        "Apna Ghar",
+        "Hamara Basera",
+        "Sarthi Niwas"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Apna Ghar' is an initiative undertaken by PSU OMCs to establish wayside rest facilities for truckers at retail outlets to make long-distance travel safer and more convenient.",
+      "evidence": "पीएसयू ओएमसी 2024-25 से 2026-27 के बीच 3 वर्षों में 1000 रिटेल आउटलेट्स पर 'अपना घर' नाम से ट्रकर्स के लिए रास्ते की सुविधाएं स्थापित करेंगी।",
+      "sourceTitle": "भारत ने ऊर्जा सुरक्षा को मजबूत किया, घरेलू खोज का विस्तार किया और स्वच्छ ऊर्जा की ओर बदलाव में तेजी लाया: पेट्रोलियम और प्राकृतिक गैस मंत्रालय की वर्षांत समीक्षा 2026",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355505&reg=48&lang=2"
+    }
+  ]
+}

@@ -19,5 +19,19 @@
     "sourceTitle": "भारत ने ऊर्जा सुरक्षा को मजबूत किया, घरेलू खोज का विस्तार किया और स्वच्छ ऊर्जा की ओर बदलाव में तेजी लाया: पेट्रोलियम और प्राकृतिक गैस मंत्रालय की वर्षांत समीक्षा 2026",
     "question": "What is the financial outlay allocated for the national offshore exploration initiative 'Samudra Manthan' to boost domestic hydrocarbon production?",
     "reason": "verifier_error:The operation was aborted due to timeout"
+  },
+  {
+    "date": "2026-12-27",
+    "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355464&reg=48&lang=2",
+    "sourceTitle": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज गुजरात के गांधीनगर में चतुर्वेद युवा सम्मेलन एवं चतुर्वेद ग्रंथों के विमोचन समारोह को संबोधित किया",
+    "question": "Under the 'Gyan Bharatam Mission', more than how many manuscripts across different languages have been collected in Gujarat alone?",
+    "reason": "verifier_error:model gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  },
+  {
+    "date": "2026-12-27",
+    "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355563&reg=48&lang=2",
+    "sourceTitle": "भारत की राष्ट्रपति ने आज विज्ञान भवन में प्रधानमंत्री राष्ट्रीय बाल पुरस्कार (पीएमआरबीपी) 2026 प्रदान किए",
+    "question": "Across how many categories is the Pradhan Mantri Rashtriya Bal Puraskar (PMRBP) conferred?",
+    "reason": "verifier_error:The operation was aborted due to timeout"
   }
 ]

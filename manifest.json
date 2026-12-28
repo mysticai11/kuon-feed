@@ -1,12 +1,17 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-28T08:36:21.601Z",
-  "lastContentDate": "2026-12-26",
+  "generatedAt": "2026-12-28T23:35:53.579Z",
+  "lastContentDate": "2026-12-29",
   "packs": [
     {
       "id": "2026-12-26",
       "path": "packs/2026-12-26.json",
       "hash": "a3f9df07e749c493"
+    },
+    {
+      "id": "2026-12-29",
+      "path": "packs/2026-12-29.json",
+      "hash": "01666c256448a669"
     }
   ],
   "retracted": [],

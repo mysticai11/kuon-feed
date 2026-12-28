@@ -33,5 +33,12 @@
     "sourceTitle": "भारत की राष्ट्रपति ने आज विज्ञान भवन में प्रधानमंत्री राष्ट्रीय बाल पुरस्कार (पीएमआरबीपी) 2026 प्रदान किए",
     "question": "Across how many categories is the Pradhan Mantri Rashtriya Bal Puraskar (PMRBP) conferred?",
     "reason": "verifier_error:The operation was aborted due to timeout"
+  },
+  {
+    "date": "2026-12-29",
+    "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2356036&reg=48&lang=2",
+    "sourceTitle": "संसद प्रश्न : स्कूली शिक्षा की गुणवत्ता और शैक्षणिक मानकों को मजबूत करना",
+    "question": "Under the expanded PM e-Vidya initiative, how many DTH television channels have been launched to provide supplementary school education across India?",
+    "reason": "verifier_error:model gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   }
 ]

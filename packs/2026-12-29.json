@@ -1,0 +1,132 @@
+{
+  "schema": 2,
+  "date": "2026-12-29",
+  "items": [
+    {
+      "id": "2b289317e88609d8",
+      "topic": "Government Schemes & Initiatives",
+      "headline": "NIPUN Bharat Mission Enhances Foundational Learning",
+      "summary": "The Department of School Education and Literacy launched the NIPUN Bharat Mission under Samagra Shiksha to ensure every child achieves foundational literacy and numeracy by the end of Grade 2.",
+      "question": "On which date was the NIPUN Bharat Mission launched by the Department of School Education and Literacy?",
+      "options": [
+        "26 January 2022",
+        "2 October 2021",
+        "15 August 2020",
+        "5 July 2021"
+      ],
+      "answerIndex": 3,
+      "explanation": "The NIPUN Bharat Mission was launched by the Department of School Education and Literacy on 5 July 2021 to ensure foundational literacy and numeracy proficiency among children.",
+      "evidence": "शिक्षा मंत्रालय के स्कूली शिक्षा और साक्षरता विभाग ने पांच जुलाई 2021 को 'समझ के साथ पढ़ने और संख्यात्मक ज्ञान में दक्षता के लिए राष्ट्रीय पहल-निपुण भारत मिशन' शुरू किया था।",
+      "sourceTitle": "संसद प्रश्न : स्कूली शिक्षा की गुणवत्ता और शैक्षणिक मानकों को मजबूत करना",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2356036&reg=48&lang=2"
+    },
+    {
+      "id": "c4cb2c16a2f5c3ac",
+      "topic": "Government Initiatives",
+      "headline": "Nasha Mukt Vidyalaya Action Plan (2026–29) Launched",
+      "summary": "Under the Nasha Mukt Bharat Abhiyan, the government introduced the Nasha Mukt Vidyalaya three-year action plan (2026–29). It establishes a systematic framework for prevention, student participation, and monitoring across schools via a specialized portal.",
+      "question": "What is the operational timeframe of the Nasha Mukt Vidyalaya (NMV) action plan launched under the Nasha Mukt Bharat Abhiyan?",
+      "options": [
+        "2025–28",
+        "2023–26",
+        "2024–27",
+        "2026–29"
+      ],
+      "answerIndex": 3,
+      "explanation": "Based on the Tobacco-Free Educational Institutions (ToFEI) framework, the government initiated the Nasha Mukt Vidyalaya three-year action plan spanning 2026 to 2029 under the Nasha Mukt Bharat Abhiyan.",
+      "evidence": "टीओएफईआई की रूपरेखा के आधार पर सरकार ने नशा मुक्त भारत अभियान के तहत नशा मुक्त विद्यालय (एनएमवी) तीन-वर्षीय कार्ययोजना (2026&ndash;29) शुरू की है।",
+      "sourceTitle": "संसदीय प्रश्न: तंबाकू-मुक्त शिक्षण संस्थान",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2356092&reg=48&lang=2"
+    },
+    {
+      "id": "97bc1ba1b9e49c5a",
+      "topic": "Health & Education Policies",
+      "headline": "Prohibition of Tobacco Sales Near Educational Institutions",
+      "summary": "Implementation directives under Tobacco-Free Educational Institutions guidelines enforce strict compliance with COTPA 2003. Authorities must demarcate a tobacco-free perimeter and prohibit any sale of tobacco products within a specific radius around schools.",
+      "question": "Under the Tobacco-Free Educational Institutions (ToFEI) guidelines and COTPA provisions, within what distance from educational institutions is the sale of tobacco products prohibited?",
+      "options": [
+        "100 yards",
+        "50 yards",
+        "200 yards",
+        "150 yards"
+      ],
+      "answerIndex": 0,
+      "explanation": "ToFEI guidelines require local authorities to draw a yellow line at a distance of 100 yards around educational institutions to declare it a tobacco-free zone, ensuring no vendor sells tobacco within that 100-yard radius.",
+      "evidence": "वहीं, गतिविधि 9 के तहत यह सुनिश्चित करना है कि इस 100 गज के दायरे में कोई भी दुकान या विक्रेता तंबाकू उत्पादों की बिक्री न करे।",
+      "sourceTitle": "संसदीय प्रश्न: तंबाकू-मुक्त शिक्षण संस्थान",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2356092&reg=48&lang=2"
+    },
+    {
+      "id": "11ae207c3fdd2337",
+      "topic": "Education",
+      "headline": "PARAKH Rashtriya Sarvekshan 2024 Evaluates Foundational, Preparatory, and Middle School Stages",
+      "summary": "Under the Ministry of Education, NCERT's PARAKH conducted the PARAKH Rashtriya Sarvekshan 2024 to assess baseline competency levels among school students at foundational, preparatory, and middle stages under the National Education Policy 2020.",
+      "question": "Under the National Education Policy (NEP) 2020 framework, which classes were evaluated in the PARAKH Rashtriya Sarvekshan 2024 to assess baseline competency development at the foundational, preparatory, and middle stages?",
+      "options": [
+        "Classes 2, 5, and 8",
+        "Classes 4, 7, and 10",
+        "Classes 1, 4, and 7",
+        "Classes 3, 6, and 9"
+      ],
+      "answerIndex": 3,
+      "explanation": "The PARAKH Rashtriya Sarvekshan 2024 was conducted by NCERT's PARAKH to evaluate baseline competency development at the end of the foundational, preparatory, and middle school stages, corresponding to Classes 3, 6, and 9 respectively.",
+      "evidence": "इसका उद्देश्य राष्ट्रीय शिक्षा नीति (एनईपी) 2020 के अंतर्गत स्कूली शिक्षा के आधारभूत , प्रारंभिक और मध्य चरणों (क्रमशः कक्षा 3, 6 और 9) के अंत में विद्यार्थियों में दक्षताओं के विकास के आधारभूत प्रदर्शन का आकलन करना था।",
+      "sourceTitle": "संसद प्रश्न: उच्च शिक्षा में सरकारी स्कूलों के विद्यार्थियों के लिए प्राथमिकता के अवसर",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2356074&reg=48&lang=2"
+    },
+    {
+      "id": "a1f0f10bf5afed08",
+      "topic": "Indian Economy",
+      "headline": "Aviation Turbine Fuel Pricing Mechanism in India",
+      "summary": "Aviation Turbine Fuel prices in India have been market-determined since April 2001. To mitigate the impact of international energy volatility on domestic carriers, oil marketing companies temporarily capped price increases during 2026.",
+      "question": "Since which date have Aviation Turbine Fuel (ATF) prices been market-determined in India?",
+      "options": [
+        "01.04.2005",
+        "01.04.2001",
+        "01.04.2014",
+        "01.04.1998"
+      ],
+      "answerIndex": 1,
+      "explanation": "Aviation Turbine Fuel (ATF) prices in India have been deregulated and market-determined since 1 April 2001.",
+      "evidence": "एटीएफ की कीमतें 01.04.2001 से बाज़ार-निर्धारित हैं।",
+      "sourceTitle": "पेट्रोलियम एवं प्राकृतिक गैस मंत्रालय",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2356001&reg=48&lang=2"
+    },
+    {
+      "id": "c99c2ad205eb2223",
+      "topic": "Awards and Honours",
+      "headline": "Uttar Pradesh Tops 7th National Water Awards 2025",
+      "summary": "President Droupadi Murmu presented the 7th National Water Awards, 2025 in New Delhi. Uttar Pradesh secured the first rank among states, followed by Haryana in second place and Gujarat in third place.",
+      "question": "Which state secured the first position in the state category at the 7th National Water Awards, 2025?",
+      "options": [
+        "Rajasthan",
+        "Uttar Pradesh",
+        "Haryana",
+        "Gujarat"
+      ],
+      "answerIndex": 1,
+      "explanation": "In the 7th National Water Awards, 2025, Uttar Pradesh ranked first among states, followed by Haryana in second place and Gujarat in third place.",
+      "evidence": "7वें राष्ट्रीय जल पुरस्कार, 2025 में राज्यों में उत्तर प्रदेश पहले, हरियाणा दूसरे और गुजरात तीसरे स्थान पर रहा",
+      "sourceTitle": "राष्ट्रपति श्रीमती द्रौपदी मुर्मु ने 7वें राष्ट्रीय जल पुरस्कार, 2025 प्रदान किए",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2356113&reg=48&lang=2"
+    },
+    {
+      "id": "c2b6389a51061ed7",
+      "topic": "Awards and Honours",
+      "headline": "President Confers 7th National Water Awards 2025",
+      "summary": "President Droupadi Murmu honoured 69 winners at the 7th National Water Awards, 2025 for exceptional contributions to water conservation, groundwater recharge, drinking water supply, and sustainable water management across India.",
+      "question": "How many winners were honoured at the 7th National Water Awards, 2025 for their outstanding contributions to water conservation and management?",
+      "options": [
+        "60",
+        "69",
+        "78",
+        "51"
+      ],
+      "answerIndex": 1,
+      "explanation": "A total of 69 winners were recognized at the 7th National Water Awards, 2025 for their notable contributions to water conservation, drinking water supply, and management.",
+      "evidence": "जल संरक्षण, पीने के पानी की आपूर्ति एवं प्रबंधन में उत्कृष्ट योगदान के लिए 69 विजेताओं को सम्मानित किया गया",
+      "sourceTitle": "राष्ट्रपति श्रीमती द्रौपदी मुर्मु ने 7वें राष्ट्रीय जल पुरस्कार, 2025 प्रदान किए",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2356113&reg=48&lang=2"
+    }
+  ]
+}

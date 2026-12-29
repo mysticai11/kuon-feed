@@ -40,5 +40,12 @@
     "sourceTitle": "संसद प्रश्न : स्कूली शिक्षा की गुणवत्ता और शैक्षणिक मानकों को मजबूत करना",
     "question": "Under the expanded PM e-Vidya initiative, how many DTH television channels have been launched to provide supplementary school education across India?",
     "reason": "verifier_error:model gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  },
+  {
+    "date": "2026-12-30",
+    "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2356723&reg=48&lang=2",
+    "sourceTitle": "वीबी-जी राम जी के अंतर्गत शामिल अतिरिक्त कार्य",
+    "question": "Under the VB-G RAM G Act, 2025, how many total permissible works have been notified by the Ministry of Rural Development?",
+    "reason": "verifier_error:The operation was aborted due to timeout"
   }
 ]

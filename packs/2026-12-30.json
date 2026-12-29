@@ -1,0 +1,78 @@
+{
+  "schema": 2,
+  "date": "2026-12-30",
+  "items": [
+    {
+      "id": "675bc74daee5a154",
+      "topic": "Economy",
+      "headline": "FTA Utilisation Handbook Launched for Indian Industry",
+      "summary": "The Confederation of Indian Industry, in collaboration with CTIL and CWS, IIFT, launched the FTA Utilisation Handbook to assist Indian businesses and MSMEs in leveraging opportunities under free trade agreements.",
+      "question": "Who launched the 'FTA Utilisation Handbook' at an event organized by the Confederation of Indian Industry (CII) in New Delhi in December 2026?",
+      "options": [
+        "Nitin Kumar Yadav",
+        "Chandrajit Banerjee",
+        "Sumanta Chaudhuri",
+        "Piyush Goyal"
+      ],
+      "answerIndex": 0,
+      "explanation": "Shri Nitin Kumar Yadav, Additional Secretary in the Department of Commerce, Government of India, launched the FTA Utilisation Handbook at an event organized by CII in New Delhi.",
+      "evidence": "इस पुस्तिका का शुभारंभ भारत सरकार के वाणिज्य विभाग के अपर सचिव श्री नितिन कुमार यादव ने नई दिल्ली में सीआईआई द्वारा आयोजित एक कार्यक्रम में किया।",
+      "sourceTitle": "भारतीय व्यवसायों को बाजार तक पहुँच के अवसरों का लाभ उठाने में सहायता के लिए एफटीए उपयोग पुस्तिका का शुभारंभ",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2356728&reg=48&lang=2"
+    },
+    {
+      "id": "b98e24fcfe4bdb88",
+      "topic": "Economy",
+      "headline": "Multidimensional Poverty in India Drops to 11.28% in 2022-23",
+      "summary": "India achieved a substantial reduction in poverty, with multidimensional poverty declining from 29.17% in 2013-14 to 11.28% in 2022-23, lifting nearly 24.82 crore individuals out of multidimensional hardship.",
+      "question": "According to official data presented by the Ministry of Textiles, multidimensional poverty in India declined from 29.17% in 2013-14 to what percentage in 2022-23?",
+      "options": [
+        "19.20%",
+        "11.28%",
+        "16.75%",
+        "14.50%"
+      ],
+      "answerIndex": 1,
+      "explanation": "Official data highlighted that multidimensional poverty in India fell sharply from 29.17% in 2013-14 to 11.28% in 2022-23, enabling 24.82 crore people to move out of multidimensional poverty.",
+      "evidence": "उन्होंने बताया कि भारत में बहुआयामी गरीबी में उल्लेखनीय कमी आई है ; यह 2013-14 में 29.17% थी , जो 2022-23 में घटकर 11.28% रह गई है।",
+      "sourceTitle": "बुनकरों, कारीगरों और किसानों की आय में सुधार आर्थिक सशक्तिकरण की कुंजी: श्री गिरिराज सिंह",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2356697&reg=48&lang=2"
+    },
+    {
+      "id": "7223b85cdb18bfb7",
+      "topic": "Economy",
+      "headline": "Textile Sector Contributes One-Third of Manufacturing Jobs in India",
+      "summary": "The textile sector remains India's second-largest employment generator after agriculture, employing approximately 4.9 crore people directly and accounting for a significant share of national manufacturing employment.",
+      "question": "What percentage of total employment in India's manufacturing sector is provided by the textile sector?",
+      "options": [
+        "About 33%",
+        "About 18%",
+        "About 42%",
+        "About 25%"
+      ],
+      "answerIndex": 0,
+      "explanation": "The textile sector accounts for roughly 33% of total employment within India's manufacturing sector and directly employs around 4.9 crore people, making it the second largest employer after agriculture.",
+      "evidence": "यह क्षेत्र लगभग 4.9 करोड़ लोगों को प्रत्यक्ष रोजगार देता है और विनिर्माण क्षेत्र में कुल रोजगार का लगभग 33% हिस्सा इसी क्षेत्र से आता है।",
+      "sourceTitle": "बुनकरों, कारीगरों और किसानों की आय में सुधार आर्थिक सशक्तिकरण की कुंजी: श्री गिरिराज सिंह",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2356697&reg=48&lang=2"
+    },
+    {
+      "id": "16374774e7c2027d",
+      "topic": "Schemes",
+      "headline": "SARAS Melas Under DAY-NRLM",
+      "summary": "Under the Deendayal Antyodaya Yojana - National Rural Livelihoods Mission guidelines, State Rural Livelihoods Missions are required to organize at least two SARAS Melas annually to provide direct marketing opportunities to rural women entrepreneurs and self-help groups.",
+      "question": "According to the Ministry of Rural Development guidelines under DAY-NRLM, how many SARAS Melas is each State Rural Livelihoods Mission mandated to organize annually in their respective State/UT?",
+      "options": [
+        "At least two",
+        "At least one",
+        "At least four",
+        "At least three"
+      ],
+      "answerIndex": 0,
+      "explanation": "Guidelines issued by the Ministry of Rural Development mandate all State Rural Livelihoods Missions to organize a minimum of two SARAS Melas each year in their respective States or Union Territories to support SHG entrepreneurs.",
+      "evidence": "मंत्रालय के दिशानिर्देशों के अनुसार , दक्षिण भारत के राज्यों सहित सभी राज्य ग्रामीण आजीविका मिशनों के लिए अपने - अपने राज्यों / संघ राज्य क्षेत्रों में प्रतिवर्ष कम से कम दो सरस मेले आयोजित करना अनिवार्य है।",
+      "sourceTitle": "राष्ट्रीय सरस मेला",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2356722&reg=48&lang=2"
+    }
+  ]
+}

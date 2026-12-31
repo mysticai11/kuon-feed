@@ -1,0 +1,114 @@
+{
+  "schema": 2,
+  "date": "2027-01-01",
+  "items": [
+    {
+      "id": "3e357df2fb5124bb",
+      "topic": "Economy",
+      "headline": "Implementation of the Code on Social Security 2020",
+      "summary": "The Code on Social Security, 2020 provides a comprehensive structure for social security measures and welfare schemes tailored for gig and platform workers across India.",
+      "question": "From which date did the 'Code on Social Security, 2020', providing social security safeguards for gig and platform workers, come into effect?",
+      "options": [
+        "1 January 2026",
+        "21 November 2025",
+        "15 August 2025",
+        "31 March 2026"
+      ],
+      "answerIndex": 1,
+      "explanation": "The Code on Social Security, 2020 came into effect on 21 November 2025, establishing provisions and welfare schemes for gig and platform workers.",
+      "evidence": "'सामाजिक सुरक्षा संहिता, 2020', जो 21 नवंबर 2025 से लागू हुई है, गिग और प्लेटफॉर्म वर्कर्स के लिए सामाजिक सुरक्षा उपायों का ढांचा प्रदान करती है।",
+      "sourceTitle": "सरकार ने एआई से जुड़े बदलावों को देखते हुए एआई शासन, रोज़गार सुरक्षा और श्रम बल की तैयारी को मज़बूत किया",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2357750&reg=48&lang=2"
+    },
+    {
+      "id": "d4b49689f3cb4e0a",
+      "topic": "Economy",
+      "headline": "India's Electronics Manufacturing Meets Vast Majority of Domestic Mobile Demand",
+      "summary": "Driven by targeted policy initiatives such as the Production Linked Incentive scheme, India has emerged as the world's second-largest mobile manufacturer by volume, meeting almost all of its domestic mobile phone demand locally.",
+      "question": "What percentage of India's domestic mobile phone demand is met through domestic production?",
+      "options": [
+        "91.0%",
+        "95.4%",
+        "99.2%",
+        "85.5%"
+      ],
+      "answerIndex": 2,
+      "explanation": "Due to the successful implementation of the PLI-LSEM scheme, approximately 99.2% of domestic demand for mobile phones in India is fulfilled through domestic production.",
+      "evidence": "साथ ही देश में मोबाइल फोन की लगभग 99.2% घरेलू माँग भारत में ही होने वाले उत्पादन से पूरी हो रही है।",
+      "sourceTitle": "पिछले एक दशक में पीएलआई योजनाओं की बदौलत इलेक्ट्रॉनिक्स उत्पादन में 7 गुना और निर्यात में 11 गुना की वृद्धि हुई है",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2357845&reg=48&lang=2"
+    },
+    {
+      "id": "f70a4eee851e10cb",
+      "topic": "Government Schemes",
+      "headline": "Government Launches Electronic Component Manufacturing Scheme",
+      "summary": "To deepen and broaden the electronics manufacturing ecosystem across the entire supply chain, the Indian government introduced the Electronic Component Manufacturing Scheme in April 2025.",
+      "question": "In which month and year was the Electronic Component Manufacturing Scheme (ECMS) launched by the Government of India?",
+      "options": [
+        "November 2026",
+        "May 2023",
+        "March 2020",
+        "April 2025"
+      ],
+      "answerIndex": 3,
+      "explanation": "The Government of India launched the Electronic Component Manufacturing Scheme (ECMS) in April 2025 to strengthen and expand the domestic electronics manufacturing ecosystem.",
+      "evidence": "इलेक्ट्रॉनिक्स विनिर्माण पारिस्थितिकी तंत्र को और अधिक सुदृढ़ एवं व्यापक बनाने के लिए सरकार ने अप्रैल 2025 में इलेक्ट्रॉनिक्स घटक विनिर्माण योजना (ईसीएमएस) शुरू की।",
+      "sourceTitle": "पिछले एक दशक में पीएलआई योजनाओं की बदौलत इलेक्ट्रॉनिक्स उत्पादन में 7 गुना और निर्यात में 11 गुना की वृद्धि हुई है",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2357845&reg=48&lang=2"
+    },
+    {
+      "id": "5fd561200aa26bef",
+      "topic": "Government Schemes",
+      "headline": "Outlay allocated for IndiaAI Startup Financing pillar",
+      "summary": "IndiaAI Mission has designated dedicated financial support to accelerate deep tech AI enterprises and strengthen indigenous sovereign capabilities across language models and advanced computing.",
+      "question": "What is the specific financial outlay designated for the 'IndiaAI Startup Financing' pillar under the IndiaAI Mission?",
+      "options": [
+        "₹1,000 crore",
+        "₹2,307.64 crore",
+        "₹490 crore",
+        "₹1,942.5 crore"
+      ],
+      "answerIndex": 3,
+      "explanation": "IndiaAI Startup Financing is one of the core pillars of the IndiaAI Mission with an earmarked outlay of ₹1,942.5 crore to support deep tech AI startups.",
+      "evidence": "इंडियाएआई स्टार्टअप फाइनेंसिंग 1942.5 करोड़ रुपये के परिव्यय के साथ इंडियाएआई मिशन के स्तंभों में से एक है , जिसका उद्देश्य डीप टेक एआई स्टार्टअप्स को सहायता देना और उन्हें आगे बढ़ाना है।",
+      "sourceTitle": "सरकार ने डीप टेक स्टार्टअप इकोसिस्टम को मजबूत किया",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2357836&reg=48&lang=2"
+    },
+    {
+      "id": "3184f8e0658d666b",
+      "topic": "Economy",
+      "headline": "Monthly Review of Union Government Accounts up to November 2026",
+      "summary": "The Union Finance Ministry released the monthly review of government accounts up to November 2026 for FY 2026-27, highlighting total receipts of ₹21,33,979 crore and a total expenditure of ₹32,05,378 crore.",
+      "question": "According to the Union Government accounts review up to November 2026, what amount was transferred to State Governments as their share of taxes?",
+      "options": [
+        "₹7,54,492 crore",
+        "₹15,05,722 crore",
+        "₹8,37,153 crore",
+        "₹10,26,464 crore"
+      ],
+      "answerIndex": 3,
+      "explanation": "Up to November 2026, the Government of India transferred ₹10,26,464 crore to State Governments as their share of taxes, reflecting an increase of ₹89,903 crore compared to the previous year.",
+      "evidence": "इस अवधि के दौरान , भारत सरकार ने करों में हिस्सेदारी के रूप में राज्य सरकारों को ₹10,26,464 करोड़ हस्तांतरित किए हैं , जो बीते वर्ष की तुलना में ₹89,903 करोड़ अधिक है।",
+      "sourceTitle": "नवंबर 2026 (वित्त वर्ष 2026-27) तक भारत सरकार के खातों की मासिक समीक्षा",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2357832&reg=48&lang=2"
+    },
+    {
+      "id": "6c2e13149dcbc259",
+      "topic": "Government Schemes",
+      "headline": "Pulses Self-Reliance Mission Exceeds First-Year Targets",
+      "summary": "The Department of Agriculture and Farmers Welfare highlighted key milestones of the Pulses Self-Reliance Mission, launched with an outlay of ₹11,440 crore, which exceeded its targets in acreage, production, and productivity during 2025-26.",
+      "question": "What is the total financial outlay of the Dalhan Atmanirbharta Mission launched on 11 October 2025?",
+      "options": [
+        "₹9,500 crore",
+        "₹14,250 crore",
+        "₹18,000 crore",
+        "₹11,440 crore"
+      ],
+      "answerIndex": 3,
+      "explanation": "The Dalhan Atmanirbharta Mission was launched on 11 October 2025 with an outlay of ₹11,440 crore to achieve self-reliance in pulses.",
+      "evidence": "11 अक्टूबर 2025 को ₹11,440 करोड़ के परिव्यय के साथ प्रारंभ किए गए दलहन आत्मनिर्भरता मिशन ने अपने प्रथम वर्ष (2025-26) में क्षेत्रफल, उत्पादन एवं उत्पादकता के तीनों निर्धारित लक्ष्यों से अधिक उपलब्धि हासिल की है।",
+      "sourceTitle": "कृषि और किसान कल्याण मंत्रालय के कृषि और किसान कल्याण विभाग की वर्षांत समीक्षा 2026",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2357723&reg=48&lang=2"
+    }
+  ]
+}

@@ -47,5 +47,26 @@
     "sourceTitle": "वीबी-जी राम जी के अंतर्गत शामिल अतिरिक्त कार्य",
     "question": "Under the VB-G RAM G Act, 2025, how many total permissible works have been notified by the Ministry of Rural Development?",
     "reason": "verifier_error:The operation was aborted due to timeout"
+  },
+  {
+    "date": "2027-01-01",
+    "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2357750&reg=48&lang=2",
+    "sourceTitle": "सरकार ने एआई से जुड़े बदलावों को देखते हुए एआई शासन, रोज़गार सुरक्षा और श्रम बल की तैयारी को मज़बूत किया",
+    "question": "Who will chair the High-Level Standing Committee on 'Education to Employment and Enterprise' proposed in the Union Budget 2026-27?",
+    "reason": "verifier_error:The operation was aborted due to timeout"
+  },
+  {
+    "date": "2027-01-01",
+    "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2357836&reg=48&lang=2",
+    "sourceTitle": "सरकार ने डीप टेक स्टार्टअप इकोसिस्टम को मजबूत किया",
+    "question": "What is the total financial outlay approved for the IndiaAI Mission over a period of five years?",
+    "reason": "evidence_too_long"
+  },
+  {
+    "date": "2027-01-01",
+    "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2357723&reg=48&lang=2",
+    "sourceTitle": "कृषि और किसान कल्याण मंत्रालय के कृषि और किसान कल्याण विभाग की वर्षांत समीक्षा 2026",
+    "question": "According to the Year-End Review 2026 of the Ministry of Agriculture and Farmers Welfare, what is India's estimated foodgrain production for the year 2025-26?",
+    "reason": "verifier_error:model gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   }
 ]

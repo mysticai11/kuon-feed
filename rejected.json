@@ -68,5 +68,12 @@
     "sourceTitle": "कृषि और किसान कल्याण मंत्रालय के कृषि और किसान कल्याण विभाग की वर्षांत समीक्षा 2026",
     "question": "According to the Year-End Review 2026 of the Ministry of Agriculture and Farmers Welfare, what is India's estimated foodgrain production for the year 2025-26?",
     "reason": "verifier_error:model gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  },
+  {
+    "date": "2027-01-02",
+    "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2358184&reg=48&lang=2",
+    "sourceTitle": "सरकार ने कपास के आयात पर सीमा शुल्क में छूट 30 जून 2027 तक बढ़ाई",
+    "question": "Until which date has the Ministry of Finance extended the customs duty exemption on the import of cotton?",
+    "reason": "verifier_error:The operation was aborted due to timeout"
   }
 ]
